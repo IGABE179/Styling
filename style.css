@@ -1,0 +1,29 @@
+body{
+
+    background-color: black;
+}
+.heading{
+color:rgb(110, 15, 61);
+font-size: 40px;
+display: flex;
+width: 100%;
+align-items: center;
+text-align: center;
+justify-content: center;
+}
+p{
+color:white;
+font-size: 12px;
+line-height:20px;
+font-family: Arial, Helvetica, sans-serif;
+text-align:center;
+}
+img{
+border:5px solid rgb(150, 91, 91);
+padding:100px;
+margin:10px 10px 10px 350px;
+}
+footer{
+font-style: italic;
+margin:10px 20px 10px 50px;
+}
