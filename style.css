@@ -1,7 +1,11 @@
 body{
-
-    background-color: black;
-}
+    background-image:url(/Olga.jpg);
+    height: 100vh;
+    width:auto;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    }
 .heading{
 color:rgb(110, 15, 61);
 font-size: 40px;
